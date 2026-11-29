@@ -1,0 +1,7 @@
+<resources>
+    <style name="Base.Theme.Pr7ZauchivanieSlov" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_light</item>
+    </style>
+
+    <style name="Theme.Pr7ZauchivanieSlov" parent="Base.Theme.Pr7ZauchivanieSlov" />
+</resources>

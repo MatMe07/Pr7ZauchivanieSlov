@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Карточки для заучивания слов</string>
+    <string name="title_sets">Наборы слов</string>
+    <string name="title_new_set">Новый набор</string>
+    <string name="title_add_word">Добавить слово</string>
+    <string name="title_training">Тренировка</string>
+    <string name="button_create">Создать</string>
+    <string name="button_new_set">Новый набор</string>
+    <string name="button_train">Тренировка</string>
+    <string name="button_add_word">Добавить слово</string>
+    <string name="button_import">Импорт</string>
+    <string name="button_save">Сохранить</string>
+    <string name="button_shuffle">Перемешать</string>
+    <string name="button_next">Следующая</string>
+    <string name="button_learned">Выучено</string>
+    <string name="hint_set_name">Название набора</string>
+    <string name="hint_word">Слово</string>
+    <string name="hint_translation">Перевод</string>
+    <string name="empty_sets">Наборов пока нет</string>
+    <string name="empty_words">В наборе пока нет слов</string>
+    <string name="set_progress">%1$d/%2$d выучено</string>
+    <string name="card_progress">Карточка %1$d из %2$d</string>
+    <string name="status_neutral">Введите перевод</string>
+    <string name="status_correct">Верно</string>
+    <string name="status_incorrect">Неверно</string>
+    <string name="error_empty_fields">Заполните оба поля</string>
+    <string name="error_empty_set_name">Введите название набора</string>
+    <string name="error_invalid_set">Набор не выбран</string>
+    <string name="error_no_valid_words">В файле нет подходящих строк</string>
+    <string name="error_file_read">Не удалось прочитать файл</string>
+    <string name="error_no_file_app">Нет подходящего приложения для выбора файла</string>
+    <string name="error_wrong_translation">Сначала введите верный перевод</string>
+    <string name="message_set_created">Набор создан</string>
+    <string name="message_word_added">Слово добавлено</string>
+    <string name="message_marked_learned">Отмечено как выученное</string>
+    <string name="message_words_imported">Импортировано слов: %1$d</string>
+</resources>

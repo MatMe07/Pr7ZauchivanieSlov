@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="correct_light">#FF81C784</color>
+    <color name="incorrect_light">#FFE57373</color>
+    <color name="neutral_light">#FFBDBDBD</color>
+</resources>
